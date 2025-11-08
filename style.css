@@ -1,0 +1,99 @@
+@font-face {
+    font-family: montserrat;
+    src: url(fonts/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: roboto;
+    src: url(fonts/Roboto-Italic-VariableFont_wdth\,wght.ttf);
+}
+
+h1{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+td{
+   width: 300px;
+   height:300px;
+   text-align: center;
+}
+
+td:hover{
+    font-size: 15px;
+
+}
+
+.card-01{
+    background-color: #bce3e8;
+   
+}
+
+.card-02{
+    background-color: #faccb2;
+    
+}
+
+.card-03{
+    background-color: #d7e9ca;
+
+}
+
+.card-04{
+    background-color: #d2cfea;
+}
+
+.card-05{
+    background-color: #dadadb;
+}
+
+.card-06{
+    background-color: #fbe9b1;
+}
+
+.card-01{
+    font-family: montserrat;
+}
+
+.card-02{
+    font-family: roboto;
+}
+
+.card-03{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+}
+
+.card-04{
+    font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+
+.card-05{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-06{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+}
+
+.fa-slab-press{
+    font-size: 50px;
+    text-align: center;
+}
+
+.fa-regular{
+    font-size: 50px;
+    text-align: center;
+}
