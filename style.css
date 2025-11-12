@@ -4,9 +4,8 @@
 }
 @font-face {
     font-family: roboto;
-    src: url(fonts/Roboto-Italic-VariableFont_wdth\,wght.ttf);
+    src: url(fonts/Roboto-Italic-VariableFont_wdth\,wght.ttf)
 }
-
 h1{
     text-align: center;
 }
@@ -16,7 +15,7 @@ p{
 }
 
 td{
-   width: 300px;
+   width: 200px;
    height:300px;
    text-align: center;
 }
@@ -28,29 +27,38 @@ td:hover{
 
 .card-01{
     background-color: #bce3e8;
-   
+   border-radius: 10px;
+   box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
 }
 
 .card-02{
     background-color: #faccb2;
-    
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
 }
 
 .card-03{
     background-color: #d7e9ca;
-
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
 }
 
 .card-04{
     background-color: #d2cfea;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
 }
 
 .card-05{
     background-color: #dadadb;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
 }
 
 .card-06{
     background-color: #fbe9b1;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
 }
 
 .card-01{
